@@ -15,6 +15,22 @@ public class Day5 {
         System.out.println(s1 == s3);
         System.out.println(s3 == s4);
         System.out.println(s5 == s6);
+
+        // Now consider this example
+
+        String a = "Niranjan" ;
+        String b =  a + "Murthy" ;
+
+        System.out.println(a);
+        System.out.println(b);
+
+        // So in Memory pool
+        // 1.  object is created for "Niranjan" and reference "a" pointing to it
+        // when string b is created , as wkt strings are non mutable 
+
+
+        
+
     }
     
 }
